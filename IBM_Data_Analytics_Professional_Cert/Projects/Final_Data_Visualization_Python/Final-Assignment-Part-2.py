@@ -204,4 +204,4 @@ def update_output_container(selected_year, selected_statistics):
 
 # Run the app
 if __name__ == '__main__':
-    app.run_server(debug=True)
+    app.run()

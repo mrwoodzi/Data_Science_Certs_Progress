@@ -2,8 +2,7 @@
 import pandas as pd
 import plotly.graph_objects as go
 import dash
-import dash_html_components as html
-import dash_core_components as dcc
+from dash import html, dcc
 from dash.dependencies import Input, Output
 # Read the airline data into the pandas dataframe
 airline_data =  pd.read_csv('https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBMDeveloperSkillsNetwork-DV0101EN-SkillsNetwork/Data%20Files/airline_data.csv', 
@@ -36,4 +35,4 @@ def get_graph(entered_year):
     return fig
 # Run the app
 if __name__ == '__main__':
-    app.run_server()
+    app.run()
