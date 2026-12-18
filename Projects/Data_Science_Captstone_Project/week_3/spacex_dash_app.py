@@ -122,7 +122,7 @@ def success_payload_scatter_chart(entered_site, payload_range):
 
 # Run the app
 if __name__ == "__main__":
-    app.run_server(debug=True) # debug=True # enables hot reloading so as changes are made, changes are seen
+    app.run()
 
 
 # 1. Which site has the largest successful launches?

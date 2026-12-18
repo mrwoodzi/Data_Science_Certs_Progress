@@ -1,0 +1,42 @@
+# Windows x64, Python 3.12. Regenerate requirements.txt after editing this file.
+# Notebook tools and SQL labs
+ipykernel
+ipython-sql
+ipywidgets
+jupyterlab
+nbconvert
+nbformat
+# ipython-sql 0.5 uses the legacy DEFAULT table style.
+prettytable<3.12
+sqlalchemy
+sqlparse
+
+# Data analysis and visualization
+beautifulsoup4
+bokeh
+dash>=3
+dask[dataframe,distributed]
+flask>=3.1.3
+folium
+lxml
+lz4
+matplotlib
+numpy
+openpyxl
+pandas>=2.2,<3
+pillow>=13
+plotly
+pyarrow
+pyproj
+pyyaml
+requests
+scikit-learn
+scipy
+seaborn
+tqdm
+wget
+wordcloud
+xlrd
+
+# Development tools
+black
